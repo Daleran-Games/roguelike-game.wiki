@@ -2,12 +2,8 @@
 
 ## Vision
 
-### Mission Statement
+## Gameplay Features
 
-### Gameplay
-
-### Setting
-
-## Features
+## Setting
 
 
